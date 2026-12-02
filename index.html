@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nectome | Biomedical R&D &amp; Sustainable Energy Systems</title>
+  <meta name="description" content="Nectome develops biomedical devices, ultra-low-power autonomous sensors, and sustainable energy harvesting & storage solutions from concept to commercialisation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name">NECTOME</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#focus" data-i18n="nav.focus">Focus Areas</a>
+        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="#pipeline" data-i18n="nav.pipeline">R&amp;D Pipeline</a>
+        <a href="#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero.eyebrow">BIOMEDICAL R&amp;D × SUSTAINABLE ENERGY SYSTEMS</span>
+        </div>
+        <h1 class="hero-title" data-i18n="hero.title">
+          From Concept to Reality: Self-Powered Biomedical &amp; Autonomous Systems
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Nectome bridges biomedical engineering, ultra-low-power sensing, and sustainable energy harvesting and storage technologies to deliver reliable, manufacturable deep-tech solutions.
+        </p>
+        <div class="hero-cta">
+          <a href="#focus" class="btn btn-primary" data-i18n="hero.ctaPrimary">Explore Focus Areas</a>
+          <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaSecondary">Partner With Us</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <span class="metric-num">01</span>
+            <span class="metric-label" data-i18n="hero.m1">Bioelectronics &amp; Wearables</span>
+          </div>
+          <div class="metric">
+            <span class="metric-num">02</span>
+            <span class="metric-label" data-i18n="hero.m2">Energy Harvesting &amp; Storage</span>
+          </div>
+          <div class="metric">
+            <span class="metric-num">03</span>
+            <span class="metric-label" data-i18n="hero.m3">Prototyping &amp; Valorisation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="media-frame">
+          <img src="assets/hero-bioelectronics.png" alt="Flexible bioelectronic wearable sensor and energy harvesting architecture" />
+          <div class="media-caption">
+            <span class="mono">PLATFORM // 01</span>
+            <span data-i18n="hero.caption">Flexible Bioelectronic &amp; Piezoelectric Micro-Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Focus Areas (01 - 04 Remergen-inspired modular layout) -->
+  <section class="section" id="focus">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index mono">SECTION // 01</span>
+        <h2 class="section-title" data-i18n="focus.heading">Core Focus Areas</h2>
+        <p class="section-desc" data-i18n="focus.subheading">
+          Integrating healthcare-grade engineering with sustainable functional materials, low-power electronics, and scalable manufacturing pathways.
+        </p>
+      </div>
+
+      <div class="focus-tabs" role="tablist">
+        <button class="focus-tab active" data-tab="0" role="tab">
+          <span class="mono">01.</span>
+          <span data-i18n="focus.t1.short">Biomedical &amp; Bioelectronics</span>
+        </button>
+        <button class="focus-tab" data-tab="1" role="tab">
+          <span class="mono">02.</span>
+          <span data-i18n="focus.t2.short">Smart Sensors &amp; Low-Power</span>
+        </button>
+        <button class="focus-tab" data-tab="2" role="tab">
+          <span class="mono">03.</span>
+          <span data-i18n="focus.t3.short">Energy Harvesting &amp; Storage</span>
+        </button>
+        <button class="focus-tab" data-tab="3" role="tab">
+          <span class="mono">04.</span>
+          <span data-i18n="focus.t4.short">Modelling &amp; Valorisation</span>
+        </button>
+      </div>
+
+      <div class="focus-panels">
+        <!-- Panel 01 -->
+        <article class="focus-card active" data-panel="0">
+          <div class="focus-text">
+            <div class="card-num mono">01 / 04</div>
+            <h3 data-i18n="focus.t1.title">Biomedical Systems &amp; Bioelectronics</h3>
+            <p data-i18n="focus.t1.desc">
+              We conduct end-to-end R&amp;D and product development for healthcare technologies, wearable monitoring devices, and next-generation implantable bioelectronics. Guided by biocompatibility, miniaturisation, and continuous operation, we engineer reliable solutions tailored for clinical and real-world deployment.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="focus.t1.tag1">Wearable Bioelectronics</li>
+              <li data-i18n="focus.t1.tag2">Biocompatible Interfaces</li>
+              <li data-i18n="focus.t1.tag3">Self-Powered Medical Devices</li>
+            </ul>
+          </div>
+          <div class="focus-image">
+            <img src="assets/hero-bioelectronics.png" alt="Biomedical Systems and Bioelectronics" />
+          </div>
+        </article>
+
+        <!-- Panel 02 -->
+        <article class="focus-card" data-panel="1">
+          <div class="focus-text">
+            <div class="card-num mono">02 / 04</div>
+            <h3 data-i18n="focus.t2.title">Smart Sensors &amp; Low-Power Electronics</h3>
+            <p data-i18n="focus.t2.desc">
+              We design embedded systems, power-management electronics, and autonomous sensor architectures for continuous medical and environmental monitoring. By minimising power budgets at the hardware level, we enable long-lasting, low-maintenance, and high-precision sensing platforms.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="focus.t2.tag1">Autonomous Sensing</li>
+              <li data-i18n="focus.t2.tag2">Power Management ICs &amp; Circuits</li>
+              <li data-i18n="focus.t2.tag3">Miniaturised Embedded Systems</li>
+            </ul>
+          </div>
+          <div class="focus-image">
+            <img src="assets/area-biomedical.png" alt="Smart Sensors and Low-Power Electronics" />
+          </div>
+        </article>
+
+        <!-- Panel 03 -->
+        <article class="focus-card" data-panel="2">
+          <div class="focus-text">
+            <div class="card-num mono">03 / 04</div>
+            <h3 data-i18n="focus.t3.title">Functional Materials, Energy Harvesting &amp; Storage</h3>
+            <p data-i18n="focus.t3.desc">
+              We focus on the device-level integration of flexible piezoelectric and triboelectric harvesters, bio-based sustainable electrode materials, and hybrid energy storage modules. Bridging materials characterisation and functional prototyping, we translate laboratory breakthroughs into manufacturable industrial components.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="focus.t3.tag1">Piezoelectric &amp; Triboelectric Harvesters</li>
+              <li data-i18n="focus.t3.tag2">Bio-Based Supercapacitor Electrodes</li>
+              <li data-i18n="focus.t3.tag3">Hybrid Energy Modules</li>
+            </ul>
+          </div>
+          <div class="focus-image">
+            <img src="assets/area-materials.png" alt="Functional Materials, Energy Harvesting and Storage" />
+          </div>
+        </article>
+
+        <!-- Panel 04 -->
+        <article class="focus-card" data-panel="3">
+          <div class="focus-text">
+            <div class="card-num mono">04 / 04</div>
+            <h3 data-i18n="focus.t4.title">Computational Design, Prototyping &amp; Valorisation</h3>
+            <p data-i18n="focus.t4.desc">
+              We provide an integrated development pipeline spanning feasibility, computational performance modelling, functional prototype validation, and IP-driven commercialisation. We transform academic and deep-tech research outputs into market-ready products aligned with quality assurance, regulatory compliance, and scalable manufacturing.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="focus.t4.tag1">Electromechanical Simulation</li>
+              <li data-i18n="focus.t4.tag2">Design for Manufacturability</li>
+              <li data-i18n="focus.t4.tag3">IP &amp; Technology Valorisation</li>
+            </ul>
+          </div>
+          <div class="focus-image">
+            <img src="assets/area-simulation.png" alt="Computational Design, Prototyping and Valorisation" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three Pillars / Value Proposition -->
+  <section class="section section-alt" id="capabilities">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index mono">SECTION // 02</span>
+        <h2 class="section-title" data-i18n="pillars.heading">Why Nectome</h2>
+        <p class="section-desc" data-i18n="pillars.subheading">
+          An industrial R&amp;D partner connecting biomedical rigor with autonomous energy systems and deep-tech venture readiness.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num mono">01.</span>
+            <span class="pillar-badge" data-i18n="pillars.p1.badge">HEALTHCARE CORE</span>
+          </div>
+          <h3 data-i18n="pillars.p1.title">Biomedical Depth</h3>
+          <p data-i18n="pillars.p1.desc">
+            Safety- and reliability-first engineering aligned with human healthcare, wearable diagnostics, and bioelectronic device standards.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num mono">02.</span>
+            <span class="pillar-badge" data-i18n="pillars.p2.badge">AUTONOMOUS POWER</span>
+          </div>
+          <h3 data-i18n="pillars.p2.title">Energy Autonomy</h3>
+          <p data-i18n="pillars.p2.desc">
+            Reducing external battery dependency through piezoelectric/triboelectric harvesting, sustainable storage, and ultra-low-power electronics integration.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num mono">03.</span>
+            <span class="pillar-badge" data-i18n="pillars.p3.badge">LAB TO MARKET</span>
+          </div>
+          <h3 data-i18n="pillars.p3.title">Research to Product</h3>
+          <p data-i18n="pillars.p3.desc">
+            End-to-end execution from materials and circuit design to functional prototyping, technology valorisation dossiers, and industrial scaling.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research-to-Market Pipeline -->
+  <section class="section" id="pipeline">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index mono">SECTION // 03</span>
+        <h2 class="section-title" data-i18n="pipeline.heading">Research-to-Market Pipeline</h2>
+        <p class="section-desc" data-i18n="pipeline.subheading">
+          Structured engineering methodology translating early-stage materials and sensor concepts into validated industrial demonstrators.
+        </p>
+      </div>
+
+      <div class="pipeline-steps">
+        <div class="step-item">
+          <div class="step-marker mono">STEP 01</div>
+          <h4 data-i18n="pipeline.s1.title">Feasibility &amp; Screening</h4>
+          <p data-i18n="pipeline.s1.desc">Technical maturity assessment, energy budget modelling, and application requirement mapping.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-marker mono">STEP 02</div>
+          <h4 data-i18n="pipeline.s2.title">Material &amp; Circuit Integration</h4>
+          <p data-i18n="pipeline.s2.desc">Combining functional harvesting/storage elements with miniaturised low-power sensing hardware.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-marker mono">STEP 03</div>
+          <h4 data-i18n="pipeline.s3.title">Prototyping &amp; Reliability</h4>
+          <p data-i18n="pipeline.s3.desc">Fabrication of reproducible demonstrators, electromechanical/electrochemical testing, and quality validation.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-marker mono">STEP 04</div>
+          <h4 data-i18n="pipeline.s4.title">Valorisation &amp; Scale-Up</h4>
+          <p data-i18n="pipeline.s4.desc">IP strategy, regulatory readiness, manufacturability assessment, and commercial deployment pathways.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- European Innovation & Consortium Alignment -->
+  <section class="section section-alt" id="ecosystem">
+    <div class="container ecosystem-box">
+      <div class="eco-content">
+        <span class="section-index mono">SECTION // 04</span>
+        <h2 class="section-title" data-i18n="eco.heading">European Deep-Tech &amp; Academic Collaboration</h2>
+        <p data-i18n="eco.desc">
+          Nectome actively collaborates with universities, research organisations, and industrial partners across European innovation ecosystems—supporting technology valorisation, industrial student challenges, and deep-tech venture creation at the intersection of healthcare, advanced materials, and sustainable energy.
+        </p>
+        <div class="eco-domains">
+          <span class="eco-pill" data-i18n="eco.d1">Healthcare &amp; Bioelectronics</span>
+          <span class="eco-pill" data-i18n="eco.d2">Autonomous Environmental &amp; Industrial Sensors</span>
+          <span class="eco-pill" data-i18n="eco.d3">Sustainable Functional Materials</span>
+          <span class="eco-pill" data-i18n="eco.d4">Technology Transfer &amp; Venture Mentoring</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="section-index mono">SECTION // 05</span>
+        <h2 class="section-title" data-i18n="contact.heading">Start a Collaboration</h2>
+        <p class="section-desc" data-i18n="contact.subheading">
+          Reach out to discuss R&amp;D partnerships, consortium participation, prototyping projects, or technology commercialisation.
+        </p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-label mono" data-i18n="contact.emailLabel">DIRECT INQUIRIES</span>
+            <a href="mailto:info@nectome.io" class="contact-value">info@nectome.io</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label mono" data-i18n="contact.addressLabel">HEADQUARTERS &amp; R&amp;D LAB</span>
+            <p class="contact-value" data-i18n="contact.addressValue">Technopark Innovation Campus, R&amp;D Block, Istanbul, Türkiye</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="name" data-i18n="contact.fName">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Dr. Jane Doe" />
+        </div>
+        <div class="form-row">
+          <label for="org" data-i18n="contact.fOrg">Organisation / Institution</label>
+          <input type="text" id="org" name="org" required placeholder="University / Company" />
+        </div>
+        <div class="form-row">
+          <label for="email" data-i18n="contact.fEmail">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="name@organisation.eu" />
+        </div>
+        <div class="form-row">
+          <label for="message" data-i18n="contact.fMsg">Project / Collaboration Scope</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.fSubmit">Send Message</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name">NECTOME</span>
+        <span class="footer-copy" data-i18n="footer.copy">© 2026 Nectome Biomedical &amp; Deep-Tech R&amp;D. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#focus" data-i18n="nav.focus">Focus Areas</a>
+        <a href="#pipeline" data-i18n="nav.pipeline">R&amp;D Pipeline</a>
+        <a href="#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
